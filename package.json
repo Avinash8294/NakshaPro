@@ -1,0 +1,29 @@
+{
+  "name": "field",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node geometry.test.js",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/geolocation": "^7.1.8",
+    "fflate": "^0.8.4",
+    "idb-keyval": "^6.3.0",
+    "leaflet": "^1.9.4",
+    "pdfjs-dist": "^4.10.38",
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6"
+  }
+}
